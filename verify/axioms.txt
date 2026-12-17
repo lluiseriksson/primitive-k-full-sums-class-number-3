@@ -1,0 +1,150 @@
+'H3.lastIncluded' does not depend on any axioms
+'H3.table' does not depend on any axioms
+'H3.row_valid' depends on axioms: [propext, Quot.sound]
+'H3.affine_ratio' depends on axioms: [propext, Quot.sound]
+'H3.tailForm' depends on axioms: [propext, Quot.sound]
+'H3.strict_tail' depends on axioms: [propext, Quot.sound]
+'H3.strict_step' depends on axioms: [propext, Quot.sound]
+'H3.den_pos' depends on axioms: [propext]
+'H3.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.firstOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.finiteRecipTable' does not depend on any axioms
+'H3.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.smallHeight' depends on axioms: [propext, Quot.sound]
+'H3.thinCoverage' does not depend on any axioms
+'H3.normForm' depends on axioms: [propext, Quot.sound]
+'H3.normSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.qTest' depends on axioms: [propext, Quot.sound]
+'H3.qPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.nonPrincipal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.linClosed' depends on axioms: [propext, Quot.sound]
+'H3.qLat' depends on axioms: [propext]
+'H3.qNZ' depends on axioms: [propext]
+'H3.oddD' depends on axioms: [propext]
+'H3.twice' depends on axioms: [propext, Quot.sound]
+'H3.barBar' depends on axioms: [propext, Quot.sound]
+'H3.cMul' depends on axioms: [propext, Quot.sound]
+'H3.cAdd' depends on axioms: [propext, Quot.sound]
+'H3.cNorm' depends on axioms: [propext, Quot.sound]
+'H3.barTimes' depends on axioms: [propext, Quot.sound]
+'H3.barSpan' depends on axioms: [propext, Quot.sound]
+'H3.barSame' depends on axioms: [propext, Quot.sound]
+'H3.barQ' depends on axioms: [propext, Quot.sound]
+'H3.mulInto' depends on axioms: [propext, Quot.sound]
+'H3.prodInto' does not depend on any axioms
+'H3.divSound' does not depend on any axioms
+'H3.qPair' depends on axioms: [propext, Quot.sound]
+'H3.qCube' depends on axioms: [propext, Quot.sound]
+'H3.squareBar' depends on axioms: [propext, Quot.sound]
+'H3.squareNonPrincipal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.repClosed' depends on axioms: [propext, Quot.sound]
+'H3.repNZ' depends on axioms: [propext, Quot.sound]
+'H3.repEq' depends on axioms: [propext]
+'H3.repStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.repAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.repKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.repUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.clsBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.clsRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.classNumberThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.clsExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.clsBar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.descOne' depends on axioms: [propext, Quot.sound]
+'H3.descTimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.descPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.principalCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.fullCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.tailBound' does not depend on any axioms
+'H3.logTable' does not depend on any axioms
+'H3.machin' does not depend on any axioms
+'H3.gammaBound' does not depend on any axioms
+'H3.fee' does not depend on any axioms
+'H3.overweight' does not depend on any axioms
+'H3.archBounds' does not depend on any axioms
+'H3.gainRows' does not depend on any axioms
+'H3.edgeLogs' does not depend on any axioms
+'H3.edgeGains' does not depend on any axioms
+'H3.mComm' depends on axioms: [propext, Quot.sound]
+'H3.mAssoc' depends on axioms: [propext, Quot.sound]
+'H3.mDist' depends on axioms: [propext, Quot.sound]
+'H3.mOne' depends on axioms: [propext]
+'H3.mConj' depends on axioms: [propext, Quot.sound]
+'H3.mCancel' depends on axioms: [propext, Quot.sound]
+'H3.inOne' depends on axioms: [propext]
+'H3.spanClosed' depends on axioms: [propext, Quot.sound]
+'H3.genClosed' depends on axioms: [propext, Quot.sound]
+'H3.genL' depends on axioms: [propext]
+'H3.genR' depends on axioms: [propext]
+'H3.fromGen' does not depend on any axioms
+'H3.timesClosed' depends on axioms: [propext, Quot.sound]
+'H3.timesNZ' depends on axioms: [propext, Quot.sound]
+'H3.tComm' depends on axioms: [propext, Quot.sound]
+'H3.tAssoc' depends on axioms: [propext, Quot.sound]
+'H3.tSpan' depends on axioms: [propext, Quot.sound]
+'H3.spanTimes' depends on axioms: [propext, Quot.sound]
+'H3.tOne' depends on axioms: [propext, Quot.sound]
+'H3.sameRefl' depends on axioms: [propext]
+'H3.sameSymm' does not depend on any axioms
+'H3.sameTrans' depends on axioms: [propext, Quot.sound]
+'H3.sameTimes' depends on axioms: [propext, Quot.sound]
+'H3.principalIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.linearIn' depends on axioms: [propext, Quot.sound]
+'H3.gcdIn' depends on axioms: [propext, Quot.sound]
+'H3.absoluteIn' depends on axioms: [propext, Quot.sound]
+'H3.indexIn' depends on axioms: [propext, Quot.sound]
+'H3.normOfSum' depends on axioms: [propext, Quot.sound]
+'H3.indexDividesNorm' depends on axioms: [propext, Quot.sound]
+'H3.comaximalIff' depends on axioms: [propext, Quot.sound]
+'H3.increment' does not depend on any axioms
+'H3.starts' does not depend on any axioms
+'H3.propagate' depends on axioms: [propext, Quot.sound]
+'H3.debt_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.word121' depends on axioms: [propext, Quot.sound]
+'H3.word22' depends on axioms: [propext, Quot.sound]
+'H3.closeCosts' does not depend on any axioms
+'H3.ternaryCosts' does not depend on any axioms
+'H3.oddCosts' does not depend on any axioms
+'H3.dyadicTwelve' does not depend on any axioms
+'H3.dyadicSix' does not depend on any axioms
+'H3.thinLosses' does not depend on any axioms
+'H3.qIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.scalarSub' depends on axioms: [propext, Quot.sound]
+'H3.scalarMul' depends on axioms: [propext, Quot.sound]
+'H3.powerCross' depends on axioms: [propext, Quot.sound]
+'H3.powerNorm' depends on axioms: [propext, Quot.sound]
+'H3.qCross' depends on axioms: [propext, Quot.sound]
+'H3.forcedNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.toFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.fromTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.classIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.singleGenus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.powerNeg' depends on axioms: [propext, Quot.sound]
+'H3.powerBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.leastPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.leastDiv' depends on axioms: [propext, Quot.sound]
+'H3.spanGen' depends on axioms: [propext, Quot.sound]
+'H3.hermite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.latShift' depends on axioms: [propext, Quot.sound]
+'H3.swapLat' depends on axioms: [propext, Quot.sound]
+'H3.minkowskiTable' does not depend on any axioms
+'H3.reducedList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.productNorm' depends on axioms: [propext, Quot.sound]
+'H3.idealMinors' depends on axioms: [propext, Quot.sound]
+'H3.residueKey' depends on axioms: [propext, Quot.sound]
+'H3.normStep' depends on axioms: [propext, Quot.sound]
+'H3.firstFive' does not depend on any axioms
+'H3.smallTable' does not depend on any axioms
+'H3.smallClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.sqTest' depends on axioms: [propext, Quot.sound]
+'H3.qSquare' depends on axioms: [propext, Quot.sound]
+'H3.cubeCancel' depends on axioms: [propext, Quot.sound]
+'H3.lowerOrder' does not depend on any axioms
+'H3.classifiedRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.inertTest' depends on axioms: [propext, Quot.sound]
+'H3.inertPrime' depends on axioms: [propext, Quot.sound]
+'H3.squareMember' depends on axioms: [propext, Quot.sound]
+'H3.noSignedTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H3.twoUnits' depends on axioms: [propext, Classical.choice, Quot.sound]

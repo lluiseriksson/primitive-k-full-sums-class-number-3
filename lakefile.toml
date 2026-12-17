@@ -1,0 +1,6 @@
+name = "H3"
+version = "1.0.0"
+defaultTargets = ["H3"]
+
+[[lean_lib]]
+name = "H3"
